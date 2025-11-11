@@ -1,0 +1,102 @@
+{
+  "storage": {
+    "id": "storage",
+    "name": "Ingredient Storage",
+    "type": "storage",
+    "size": [1, 1],
+    "sprite": "storage.png",
+    "supportedActions": ["GET"],
+    "description": "Stores raw ingredients and supplies",
+    "cost": 100
+  },
+  "grill": {
+    "id": "grill",
+    "name": "Grill Station",
+    "type": "grill",
+    "size": [2, 1],
+    "sprite": "grill.png",
+    "supportedActions": ["GRILL", "TOAST"],
+    "description": "Cook burgers, toast buns, grill vegetables",
+    "cost": 500
+  },
+  "fryer": {
+    "id": "fryer",
+    "name": "Deep Fryer",
+    "type": "fryer",
+    "size": [1, 1],
+    "sprite": "fryer.png",
+    "supportedActions": ["FRY"],
+    "description": "Fry potatoes, chicken, onion rings",
+    "cost": 400
+  },
+  "prep": {
+    "id": "prep",
+    "name": "Prep Table",
+    "type": "prep",
+    "size": [1, 1],
+    "sprite": "prep.png",
+    "supportedActions": ["CHOP", "MIX"],
+    "description": "Chop vegetables, mix ingredients",
+    "cost": 200
+  },
+  "plating": {
+    "id": "plating",
+    "name": "Plating Station",
+    "type": "plating",
+    "size": [1, 1],
+    "sprite": "plating.png",
+    "supportedActions": ["PLATE"],
+    "description": "Assemble final dishes",
+    "cost": 300
+  },
+  "sink": {
+    "id": "sink",
+    "name": "Sink",
+    "type": "sink",
+    "size": [1, 1],
+    "sprite": "sink.png",
+    "supportedActions": ["CLEAN"],
+    "description": "Clean equipment and maintain hygiene",
+    "cost": 150
+  },
+  "fridge": {
+    "id": "fridge",
+    "name": "Refrigerator",
+    "type": "fridge",
+    "size": [1, 2],
+    "sprite": "fridge.png",
+    "supportedActions": ["GET"],
+    "description": "Store perishable ingredients, auto-refills from storage",
+    "cost": 600
+  },
+  "expo": {
+    "id": "expo",
+    "name": "Expo/Pass Station",
+    "type": "expo",
+    "size": [2, 1],
+    "sprite": "expo.png",
+    "supportedActions": [],
+    "description": "Completed dishes wait here for service",
+    "cost": 250
+  },
+  "drink_station": {
+    "id": "drink_station",
+    "name": "Drink Station",
+    "type": "drink_station",
+    "size": [1, 1],
+    "sprite": "drink_station.png",
+    "supportedActions": ["DISPENSE"],
+    "description": "Automated drink dispenser for sodas, shakes, coffee",
+    "cost": 350
+  },
+  "trash": {
+    "id": "trash",
+    "name": "Trash Bin",
+    "type": "trash",
+    "size": [1, 1],
+    "sprite": "trash.png",
+    "supportedActions": [],
+    "description": "Dispose of waste to prevent clutter",
+    "cost": 50
+  }
+}

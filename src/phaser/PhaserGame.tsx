@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import Phaser from 'phaser'
-import { BootScene } from './scenes/BootScene'
+import { DesignScene } from './scenes/DesignScene'
 
 interface PhaserGameProps {
   onGameReady?: (game: Phaser.Game) => void
@@ -35,7 +35,7 @@ export function PhaserGame({ onGameReady }: PhaserGameProps) {
           debug: false, // Set to true for development
         },
       },
-      scene: [BootScene],
+      scene: [DesignScene],
       render: {
         pixelArt: true, // Crisp pixel rendering for RimWorld-style sprites
         antialias: false,
